@@ -1,0 +1,23 @@
+Jean Dupont;+33612345678
+
+Marie Curie;+33147258369
+
+Hans Müller;+491512345678
+
+Ingrid Schmidt;+493012345678
+
+Léa Martin;+33798765432
+
+Sophie Bernard;+4915701234567
+
+Hugo Petit;+33612
+
+Emma Durand;+442071234567
+
+Adam Girard;0661234567
+
+Charles D'Artagnan;+33698765432
+
+Antoine Laurent;+33412345678
+
+
